@@ -668,7 +668,13 @@ body {
 
 @media (min-width: 46rem) {
   .events { grid-template-columns: repeat(3, 1fr); }
-  .events.events-two { grid-template-columns: repeat(2, minmax(0, 18rem)); justify-content: center; }
+  .events.events-two {
+    width: min(100%, 38rem);
+    margin-inline: auto;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    justify-content: center;
+  }
+  .events.events-two .event-main { transform: none; }
   .event-main { transform: scale(1.04); }
   .stays { grid-template-columns: repeat(2, 1fr); }
   .stay:hover { transform: translateY(-2px); }

@@ -675,6 +675,10 @@ body {
     justify-content: center;
   }
   .events.events-two .event-main { transform: none; }
+  .events.events-two .event {
+    background: rgba(255, 255, 255, 0.35);
+    border-color: rgba(179, 164, 140, 0.45);
+  }
   .event-main { transform: scale(1.04); }
   .stays { grid-template-columns: repeat(2, 1fr); }
   .stay:hover { transform: translateY(-2px); }
